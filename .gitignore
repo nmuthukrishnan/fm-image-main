@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+
+# Output and data
+output_auger/
+output_without_box/
+output/
+data/
+fm_image.egg-info/
